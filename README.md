@@ -14,9 +14,9 @@ An end-to-end **Model Context Protocol (MCP)** server built with **Python** and 
 - **Debugging Ready:** Tested with the official MCP Inspector (`npx @modelcontextprotocol/inspector`).
 
 ### Supported Libraries (Default)
-- `langchain` — `python.langchain.com/docs`
-- `llama-index` — `docs.llamaindex.ai/en/stable`
-- `openai` — `platform.openai.com/docs`
+- `langchain` — `docs.langchain.com/oss/python`
+- `llama-index` — `developers.llamaindex.ai/python`
+- `openai` — `developers.openai.com`
 - `uv` — `docs.astral.sh/uv`
 
 *(You can add more by extending `DOCS_URLS` in `mcp_server.py`.)*
@@ -46,3 +46,16 @@ mcp-server-python/
 ├── utils.py            # HTML cleaning and Groq LLM helpers
 ├── pyproject.toml      # Project configuration and dependencies
 └── README.md           # Project documentation
+
+## Web UI (DocPilot)
+
+```bash
+cp .env.example .env   # add your keys
+uv add streamlit
+uv run streamlit run app.py
+```
+
+- Chat with sources, answer styles, page count and chat download.
+- Add your own docs sites from the sidebar.
+- Extra MCP tools: `fetch_page`, `list_libraries`, and the `explain_with_docs` prompt.
+- Also built in: `fastmcp`, `fastapi` and `python` docs, parallel fetching, 1-hour cache.

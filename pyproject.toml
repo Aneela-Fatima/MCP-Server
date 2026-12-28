@@ -12,6 +12,7 @@ dependencies = [
     "groq>=1.7.0",
     "httpx>=0.29.0",
     "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
     "trafilatura>=2.4.0",
 ]
 
