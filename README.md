@@ -59,3 +59,5 @@ uv run streamlit run app.py
 - Add your own docs sites from the sidebar.
 - Extra MCP tools: `fetch_page`, `list_libraries`, and the `explain_with_docs` prompt.
 - Also built in: `fastmcp`, `fastapi` and `python` docs, parallel fetching, 1-hour cache.
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/aneela-fatima-mcp-server-maq8zf?v=75fe4bba0f53f383fb9882a4a360fc54)](https://m8ven.ai/mcp/aneela-fatima-mcp-server-maq8zf?s=readme)
